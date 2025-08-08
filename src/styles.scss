@@ -4,7 +4,8 @@
 @tailwind components;
 @tailwind utilities;
 
-@include mat.core();
+@include mat.elevation-classes();
+@include mat.app-background();
 
 html {
   --mat-expansion-header-indicator-color: var(--mdc-text-button-label-text-color);
