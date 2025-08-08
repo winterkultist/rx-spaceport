@@ -1,5 +1,5 @@
 import {Component, inject, OnInit} from '@angular/core';
-import {AsyncPipe, NgClass} from "@angular/common";
+import {NgClass} from "@angular/common";
 import {CargoComponent} from "../../shared/cargo/cargo.component";
 import {MatSlideToggle} from "@angular/material/slide-toggle";
 import {FormsModule} from "@angular/forms";
@@ -11,7 +11,6 @@ import {MatButton} from "@angular/material/button";
   selector: 'app-conveyor-belt',
   standalone: true,
   imports: [
-    AsyncPipe,
     CargoComponent,
     MatSlideToggle,
     FormsModule,

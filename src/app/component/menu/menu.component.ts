@@ -1,6 +1,5 @@
 import {Component, EventEmitter, Input, Output} from '@angular/core';
 import {MatButton} from "@angular/material/button";
-import {MatSidenav} from "@angular/material/sidenav";
 import {NgClass} from "@angular/common";
 import {generateShip} from "../../../external/generator";
 import {Ship} from "../../model/ship";
@@ -11,7 +10,6 @@ import * as _ from 'lodash'
   standalone: true,
   imports: [
     MatButton,
-    MatSidenav,
     NgClass
   ],
   templateUrl: './menu.component.html',

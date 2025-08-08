@@ -4,11 +4,9 @@ import * as _ from 'lodash'
 import {MatIcon} from "@angular/material/icon";
 import {CargoComponent} from "../../shared/cargo/cargo.component";
 import {AsyncPipe, NgClass} from "@angular/common";
-import {MatButtonToggle} from "@angular/material/button-toggle";
 import {MatSlideToggle} from "@angular/material/slide-toggle";
 import {FormsModule} from "@angular/forms";
 import {filter, interval, map, scan, tap} from "rxjs";
-import {MatProgressBar} from "@angular/material/progress-bar";
 import {MatButton} from "@angular/material/button";
 
 @Component({
@@ -18,10 +16,8 @@ import {MatButton} from "@angular/material/button";
     MatIcon,
     CargoComponent,
     NgClass,
-    MatButtonToggle,
     MatSlideToggle,
     FormsModule,
-    MatProgressBar,
     MatButton,
     AsyncPipe
   ],
@@ -55,7 +51,7 @@ export class ShipComponent implements OnInit {
   }
 
   unloadLastCargo() {
-    this.unload.emit(_.last(this.ship.cargoHold)!);
+    this.unload.emit(_.last(this.ship.cargoHold));
     this.ship.cargoHold = _.dropRight(this.ship.cargoHold);
   }
 

@@ -2,11 +2,10 @@ import {Component, inject} from '@angular/core';
 import {
   MatAccordion,
   MatExpansionPanel,
-  MatExpansionPanelDescription,
   MatExpansionPanelHeader,
   MatExpansionPanelTitle
 } from "@angular/material/expansion";
-import {filter, map, merge, Observable, of, repeat, scan, switchMap, take, takeWhile, tap} from "rxjs";
+import {Observable} from "rxjs";
 import {CargoProtocolComponent} from "./protocol/cargo-protocol.component";
 import {Cargo} from "../../../model/ship";
 import {UnloadService} from "../../../service/unload.service";
@@ -22,7 +21,6 @@ import {LocalStorageService} from "../../../service/local-storage.service";
     MatAccordion,
     MatExpansionPanel,
     MatExpansionPanelTitle,
-    MatExpansionPanelDescription,
     MatExpansionPanelHeader,
     CargoProtocolComponent,
     MatIcon,

@@ -1,8 +1,6 @@
 import {Component, EventEmitter, inject, OnInit} from '@angular/core';
 import {MatSidenav, MatSidenavContainer, MatSidenavContent} from "@angular/material/sidenav";
-import {ShipComponent} from "./component/ship-dock/ship/ship.component";
 import {ShipDockComponent} from "./component/ship-dock/ship-dock.component";
-import {MatButton} from "@angular/material/button";
 import {MenuComponent} from "./component/menu/menu.component";
 import {HelpPageComponent} from "./component/help-page/help-page.component";
 import {Ship} from "./model/ship";
@@ -19,9 +17,7 @@ import {startUp} from "./store/app.actions";
     MatSidenavContent,
     MatSidenav,
     MatSidenavContainer,
-    ShipComponent,
     ShipDockComponent,
-    MatButton,
     MenuComponent,
     HelpPageComponent,
     ShootingRangeComponent
