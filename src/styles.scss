@@ -8,7 +8,7 @@
 @include mat.app-background();
 
 html {
-  --mat-expansion-header-indicator-color: var(--mdc-text-button-label-text-color);
+  --mat-expansion-header-indicator-color: var(--mat-button-text-label-text-color);
   --mat-sidenav-content-background-color: rgba(0, 0, 0, 0),
 }
 
